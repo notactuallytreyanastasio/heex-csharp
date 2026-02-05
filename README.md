@@ -2,19 +2,16 @@
 
 HEEx template parser for C#/.NET. Parse Phoenix LiveView templates in .NET applications.
 
-[![NuGet](https://img.shields.io/nuget/v/Heex.svg)](https://www.nuget.org/packages/Heex/)
-
 ## Installation
 
+Download from [GitHub Releases](https://github.com/notactuallytreyanastasio/heex-csharp/releases):
+
 ```bash
-dotnet add package Heex
+# Download the latest release
+curl -LO https://github.com/notactuallytreyanastasio/heex-csharp/releases/latest/download/Heex.dll
 ```
 
-Or via Package Manager:
-
-```powershell
-Install-Package Heex
-```
+Add the DLL as a reference in your project.
 
 ## Usage
 
@@ -74,7 +71,6 @@ Renders a debug tree view of the AST.
 ## Requirements
 
 - .NET 6.0+
-- Depends on `TemperLang.Core` and `TemperLang.Std`
 
 ## Source
 
