@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <RootNamespace>Heex</RootNamespace>
+    <Version>0.1.0</Version>
+    <Description>HEEx template parser and renderer</Description>
+    <IsPackable>true</IsPackable>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="HeexTest"/>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../temper-core/TemperLang.Core.csproj"/>
+  </ItemGroup>
+</Project>
